@@ -1,0 +1,565 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+
+}
+
+
+
+    nav{
+        padding: 0 70px;
+        height: 90px;
+        width: 100%;
+        background-color: #EFF8FF;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: fixed;
+        top: 0;
+        z-index: 3;
+
+        ul{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            list-style: none;
+            font-weight: 500;
+            li{
+                
+            
+                a{
+                text-decoration: none;
+                color: #222222;
+                &:hover{
+                    color: #025595;
+                }
+                }
+        }
+
+        }
+        button{
+            width: 135px;
+            padding: 13px 0;
+            border: none;
+            border-radius: 6px;
+            background-color: #025595;
+            color: #F5F5F5;
+            font-size: 14px;
+            cursor: pointer;
+            &:hover{
+                background-color: #063d67;
+            }
+        }
+        .barsicon{
+            display: none;
+            font-size: 26px;
+            color: #025595;
+            cursor: pointer;
+        }
+    }
+
+    .hero{
+        padding: 90px 0;
+        background-color: #EFF8FF;
+        background-image: url(./../images/herobackground.png);
+        background-position: bottom right;
+        background-repeat: no-repeat;
+        height: 100vh;
+        h1{
+            max-width: 549px;
+            margin: 32px 70px 0;
+            font-weight: 700;
+            font-size: 60px;
+            line-height: 80px;
+            color: #222222;
+        }
+        .description{
+            margin: 20px 70px 50px;
+            max-width: 423px;
+            font-weight: 400;
+            line-height: 26px;
+            color: #22222280;
+        }
+        .container{
+            padding: 0 58px;
+            margin: 0 70px;
+            max-width: 868px;
+            height: 100px;
+            background-color: #FFFFFFCC;
+            border-radius: 16px;
+            backdrop-filter: blur(16px);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .card{
+            display: flex;
+            align-items: center;
+
+            .icon{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                margin-right: 20px;
+                width: 60px;
+                height: 60px;
+                border-radius: 50%;
+                background-color: #f0f6fa;
+            }
+
+            .text{
+                .name{
+                    font-weight: 500;
+                    line-height: 24px;
+                    letter-spacing: -0.22px;
+                    margin-bottom: 10px;
+                }
+                .desc{
+                    color: #22222280;
+                    font-weight: 400;
+                    line-height: 24px;
+                    letter-spacing: -0.22px;
+                }
+            }
+
+        }
+
+    }
+
+    .manual{
+        margin: 94px 70px;
+        .title{
+            font-weight: 700;
+            font-size: 39px;
+            color: #222222;
+            margin-bottom: 5px;
+        }
+        .description{
+            max-width: 382px;
+            margin-bottom: 56px;
+            font-weight: 400;
+            font-size: 15px;
+            line-height: 26px;
+            color: #22222280;
+        }
+
+        .cards{
+            display: flex;
+            justify-content: space-between;
+
+            .card{
+                padding: 30px 40px ;
+                border-radius: 15px;
+                .title{
+                    padding: 20px 0 10px;
+                    font-weight: 600;
+                    font-size: 22px;
+                    color: #222222;
+                }
+                .description{
+                    font-size: 14px;
+                    font-weight: 400;
+                    line-height: 24px;
+                }
+                &.blue{
+                    background-color: #025595;
+                    .title, .description{
+                        color: #e0eaf2;
+
+                    }
+                }
+            }
+        }
+    }
+
+    .dream-home{
+        height: 380px;
+        text-align: center;
+        color: #FFFFFF;
+        background: 
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url('./../images/dream-home.png');
+        background-repeat: no-repeat;
+        background-size: cover;
+        .title{
+            font-weight: 700;
+            font-size: 70px;
+            line-height: 56px;
+            padding: 107px 0 58px;
+        }
+        .description{
+            max-width: 606px;
+            margin: auto;
+            font-size: 30px;
+            font-weight: 400;
+            line-height: 26px;
+        }
+    }
+
+    .trending{
+        margin: 94px 70px;
+        .title{
+            margin-bottom: 5px;
+            font-size: 39px;
+            font-weight: 700;
+            line-height: 56px;
+            color: #222222;
+        }
+        .description{
+            margin-bottom: 56px;
+            max-width: 382px;
+            font-size: 15px;
+            font-weight: 400;
+            line-height: 26px;
+            color: #22222280;
+        }
+        .cards{
+            display: grid;
+            grid-template-columns: repeat(3, auto);
+            justify-content:space-between; 
+            row-gap: 30px;
+            
+            .card{
+                padding: 20px;
+                max-width: 382px; 
+                box-shadow: 0px 0px 10px 0px #0000001A;
+                border-radius: 6px;
+
+            .house-img{
+                width: 100%;
+            } 
+            .price{
+            font-size: 18px;
+            font-weight: 600;
+            line-height: 28px;
+            color: #025595;
+            margin-top: 16px;
+            }
+            .title{
+                font-size: 18px;
+                font-weight: 600;
+                line-height: 29px;
+                color: #222222;
+                margin-bottom: 38px;
+            }
+            .location{
+                display: flex;
+                align-items: center;
+                img{
+                    margin-right: 10px;
+                }
+            }
+
+            }          
+        }
+    }
+    .deals{
+        margin: 0 70px;
+        .title{
+            margin-bottom: 5px;
+            max-width: 424px;
+            font-size: 39px;
+            font-weight: 700;
+            line-height: 56px;
+            color: #222222;
+        }
+        .description{
+            margin-bottom: 56px;
+            max-width: 382px;
+            font-size: 15px;
+            font-weight: 400;
+            line-height: 26px;
+            color: #22222280;
+        }
+        ul{
+            margin: 56px 0 41px;
+            display: flex;
+            gap: 50px;
+            list-style: none;
+            font-size: 18px;
+            font-weight: 400;
+            color: #222222;
+            li{
+                a{
+                    text-decoration: none;
+                    color: #222222;
+                    &:hover{
+                    padding-bottom: 15px;
+                    color: #025595;
+                    font-weight: 600;
+                    border-bottom: 3px solid #025595;
+                    }
+                }
+            
+            
+        }
+        }
+        .cards{
+            display: flex;
+            justify-content: space-between;
+        }
+        .card{
+            position: relative;
+            max-width: 388px;
+
+            img{
+                width: 100%;
+            }
+
+            .tags{
+            display: flex;
+            gap: 7px;
+            position: absolute;
+            top: 14px;
+            left: 14px;
+            .tag{
+                padding: 6px 12px;
+                border: 1px solid #FFFFFF;
+                border-radius: 5px;
+                background-color: #22222266;
+                color: #FFFFFF;
+                font-size: 12px;
+                font-weight: 400;
+                &:nth-child(2){
+                padding: 6px 6px;
+                }
+            }
+        }
+        }
+        }
+
+        .info{
+            margin: 94px 70px 0;
+            padding-bottom: 35px;
+            max-width: 1226px;
+            display:flex;
+            gap:60px;
+            border-bottom: 1px solid #2222221A;
+
+            .sec1{
+                .logo{
+                    width: 66px;
+                    height: 50px;
+                }
+                .description{
+                    max-width: 350px;
+                    margin: 26px 0 14px ;
+                    font-weight: 400;
+                    line-height: 26px;
+                    color: #22222280;
+                }
+            }
+
+            ul{
+                display: flex;
+                flex-direction: column;
+                list-style: none;
+                gap: 16px;
+                li{
+                    font-weight: 400;
+                letter-spacing: 2%;
+                &:nth-child(1){
+                    margin-bottom: 4px;
+                    font-weight: 700;
+                    font-size: 20px;
+
+                }
+                a{
+                text-decoration: none;
+                color: #222222;
+                &:hover{
+                    color: #025595;
+                }
+                }
+                }
+            }
+
+            .sec4{
+                .title{
+                    margin-bottom: 20px;
+                    font-weight: 700;
+                    font-size: 20px;
+                    letter-spacing: 2%;
+                }
+                .location{
+                    font-weight: 400;
+                    letter-spacing: 2%;
+                    margin-bottom: 16px;
+                }
+                .logos{
+                    display: flex;
+                    gap: 16px;
+                    a{
+                    :hover{
+                        scale: 1.2;
+                    }
+                }
+                }
+            }
+        }
+
+        footer{
+            margin: 24px 70px;
+            display: flex;
+            justify-content: space-between;
+            font-size: 14px;
+            font-weight: 400;
+            letter-spacing: 2%;
+            color: #222222;
+            .right-sec{
+                display: flex;
+                gap: 30px;
+            }
+        }
+    
+
+
+
+
+@media screen and (max-width : 992px) {
+
+        nav{
+        padding: 0 20px;
+
+        ul{
+            display: none;
+        }
+
+        button{
+            display: none;
+        }
+
+        .barsicon{
+            display: block;
+        }
+
+        .logo{
+            width: 46px;
+        }
+
+    }
+
+    .hero{
+        background-size: contain;
+
+        h1{
+            margin-left: 20px;
+            font-size: 35px;
+            line-height: 46px;
+            
+        }
+
+        .description{
+            margin: 20px 20px 30px;
+            font-size: 14px;
+            line-height: 20px;
+        }
+        .container{
+            margin: 0;
+            padding: 20px 20px;
+            height: 268px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            border-radius: 0;
+        }
+    }
+
+    .manual{
+        margin: 64px 20px;
+        .title{
+            font-size: 30px;
+        }
+        .description{
+            margin-bottom: 42px;
+            line-height: 22px;
+        }
+
+        .cards{
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+
+            .card{
+                padding: 15px 17.5px ;
+                border-radius: 15px;
+            }
+        }
+    }
+    .dream-home{
+        background: 
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url('./../images/Rectangle-home.png');
+        background-repeat: no-repeat;
+        background-size: cover;
+            
+        .title{
+            font-size: 30px;
+            padding: 133px 0 15px;
+        }
+        .description{
+            font-size: 15px;
+        }
+    }
+
+    .trending{
+        margin: 0 0;
+        padding: 64px 20px;
+        .title{
+            font-size: 30px;
+        }
+        .description{
+            margin-bottom: 42px;
+            line-height: 22px;
+        }
+        .cards{
+            display: grid;
+            grid-template-columns: auto;
+            row-gap: 20px;
+        }
+    }
+    .deals{
+        margin: 0 0;
+        padding: 0 20px;
+        ul{
+            margin: 42px 0 40px;
+            font-size: 16px;
+            overflow-x:hidden;
+            gap: 30px;
+            white-space: nowrap; 
+            li:nth-child(1){
+                padding-bottom: 7px;}
+        }
+        .cards{
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+    }
+
+    .info{
+        margin: 64px 20px 0;
+        display: flex;
+        flex-direction: column;
+        gap:32px;
+    }
+
+    footer{
+        margin: 16px 14px;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        font-size: 16px;
+        text-align: center;
+        .right-sec{
+            justify-content: center;
+        }
+
+    }
+
+        
+    }
+    
